@@ -12,7 +12,7 @@ local next, pairs, FrameTime, Entity, IsValid, EyePos, EyeVector, Vector, Angle,
 tanktracktool.render = tanktracktool.render or { list = {}, edicts = 0, draws = {} }
 
 if not IsValid( tanktracktool.render.empty ) then
-    tanktracktool.render.empty = ClientsideModel( "models/props_c17/oildrum001_explosive.mdl" )
+    tanktracktool.render.empty = ClientsideModel( "models/sprops/misc/empty.mdl" )
     tanktracktool.render.empty:SetNoDraw( true )
 end
 
@@ -36,7 +36,7 @@ hook.Add( "PostDrawOpaqueRenderables", "tanktracktoolRenderDraw", function( bDra
     end
 
     if not IsValid( emptyCSENT ) then
-        tanktracktool.render.empty = ClientsideModel( "models/props_c17/oildrum001_explosive.mdl" )
+        tanktracktool.render.empty = ClientsideModel( "models/sprops/misc/empty.mdl" )
         tanktracktool.render.empty:SetNoDraw( true )
         emptyCSENT = tanktracktool.render.empty
         return
@@ -456,7 +456,7 @@ local function groupLight( controller, g )
 
     local light = csents[key]
     if not IsValid( light ) then
-        light = ClientsideModel( "models/props_c17/oildrum001_explosive.mdl" )
+        light = ClientsideModel( "models/sprops/misc/empty.mdl" )
         light:SetNoDraw( true )
         csents[key] = light
         tanktracktool.render.edicts = tanktracktool.render.edicts + 1
