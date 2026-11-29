@@ -123,13 +123,13 @@ function tanktracktool.util.getMaterial( material )
     return material
 end
 
-local emptyCSENT = ClientsideModel( "models/props_c17/oildrum001_explosive.mdl" )
+local emptyCSENT = ClientsideModel( "models/sprops/misc/empty.mdl" )
 emptyCSENT:SetNoDraw( true )
 local submat = {}
 
 function tanktracktool.util.fixWheelModel( model, bodygroups, materials, radius, width )
     if not IsValid( emptyCSENT ) then
-        emptyCSENT = ClientsideModel( "models/props_c17/oildrum001_explosive.mdl" )
+        emptyCSENT = ClientsideModel( "models/sprops/misc/empty.mdl" )
         emptyCSENT:SetNoDraw( true )
     end
 
